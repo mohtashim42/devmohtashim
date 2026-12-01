@@ -1,98 +1,111 @@
 export const profile = {
   name: "Muhammad Mohtashim",
-  role: "Full Stack & AI Engineer",
-  title: "Software Engineer | Full Stack & AI Engineer",
-  location: "Gujranwala, Pakistan",
+  role: "Software Engineer",
+  title: "Software Engineer | Full-Stack, Real-Time & AI Systems",
+  location: "Gujranwala, Punjab, Pakistan",
   email: "mohtashimbhatti425@gmail.com",
   phone: "+92 331 4204094",
   photo: "/mohtashim.jpeg",
   github: "https://github.com/mohtashim42",
   githubUsername: "mohtashim42",
+  githubContributions: "2,600+",
   linkedin: "https://linkedin.com/in/themohtashimafzal",
   linkedinUsername: "themohtashimafzal",
   summary:
-    "Software Engineer with 3+ years of experience building web applications, enterprise microservices, and multi-model AI integrations. Work across JavaScript, TypeScript (React, Next.js, Node.js, NestJS), Python (FastAPI, Flask), React Native, and AI workflows including multi-LLM gateways and WhatsApp AI bots. Hands-on experience shipping over 15 production e-commerce platforms and SaaS systems with focused attention on clean code, efficient database design, and high API performance.",
+    "Software Engineer specializing in scalable enterprise web/mobile systems, high-throughput backend APIs, and real-time distributed architectures. Experienced in building air-gapped systems, WebRTC video/audio pipelines, multi-agent AI copilot platforms, and resilient database workflows across MERN, PostgreSQL, and Oracle ecosystems.",
 };
 
 export const stackGroups = [
-  {
-    label: "core & architecture",
-    items: [
-      "Software Engineering",
-      "Full Stack Development",
-      "E-Commerce Systems",
-      "System Design",
-      "REST APIs",
-      "Microservices",
-    ],
-  },
-  {
-    label: "languages & frameworks",
-    items: [
-      "JavaScript (ES6+)",
-      "TypeScript",
-      "Python",
-      "Node.js",
-      "Express.js",
-      "NestJS",
-      "FastAPI",
-      "Flask",
-    ],
-  },
   {
     label: "frontend & mobile",
     items: [
       "React.js",
       "Next.js",
-      "React Native (Expo)",
-      "Redux Toolkit",
-      "Zustand",
+      "React Native",
+      "Expo",
+      "Electron",
+      "React Native for Web",
+      "TypeScript",
+      "JavaScript",
       "Tailwind CSS",
-      "Material-UI",
-      "Shadcn UI",
-      "HTML5 / CSS3",
+      "NativeWind",
+      "Zustand",
+      "Redux",
     ],
   },
   {
-    label: "ai & intelligent systems",
+    label: "backend & real-time",
     items: [
-      "LLM API Integration",
-      "Multi-LLM Orchestration",
-      "SSE Streaming",
-      "Async Fan-out",
-      "WhatsApp AI Integration",
-      "RAG Workflows",
-      "Prompt Engineering",
+      "Node.js",
+      "Express.js",
+      "Python",
+      "FastAPI",
+      "NestJS",
+      "Socket.io (WebSockets)",
+      "Redis Pub/Sub",
+      "LiveKit WebRTC SFU",
+      "Server-Sent Events (SSE)",
+      "REST APIs",
     ],
   },
   {
-    label: "databases & devops",
+    label: "databases & systems",
     items: [
       "PostgreSQL",
       "MongoDB",
       "Supabase",
-      "Oracle DB",
-      "SQL Server",
-      "Redis",
-      "AWS (EC2, S3)",
+      "Oracle DB (Connection Pooling)",
+      "Microservices",
+      "Dual-Topology (LAN/WAN)",
+      "Monorepos",
+    ],
+  },
+  {
+    label: "ai & devops",
+    items: [
+      "Autonomous AI Agents",
+      "Context RAG",
+      "Multi-LLM Orchestration",
+      "Prompt Engineering",
       "Docker",
-      "CI/CD",
-      "Git / GitHub",
+      "Git",
+      "GitHub Actions",
+      "AWS",
+      "Vercel",
+      "Render",
+    ],
+  },
+  {
+    label: "core & architecture",
+    items: [
+      "Enterprise Systems",
+      "Air-Gapped LAN/WAN",
+      "Full-Stack Architecture",
+      "E-Commerce Platforms",
+      "Corporate ACL Security",
+      "Stripe Payments",
     ],
   },
 ];
 
 // usage-meter style proficiency, out of 100 — used for the animated skill bars
 export const skillMeters = [
-  { label: "React / Next.js", value: 96 },
-  { label: "TypeScript / JavaScript", value: 94 },
-  { label: "Node.js / Express / NestJS", value: 92 },
-  { label: "AI & Multi-LLM Orchestration", value: 90 },
-  { label: "MongoDB / PostgreSQL / Databases", value: 90 },
-  { label: "Python & FastAPI", value: 88 },
-  { label: "React Native (Expo Mobile)", value: 86 },
-  { label: "Docker & AWS / DevOps", value: 84 },
+  { label: "React / Next.js / TypeScript", value: 96 },
+  { label: "Node.js / Express / NestJS", value: 94 },
+  { label: "React Native (Expo) / Electron", value: 92 },
+  { label: "Autonomous AI Agents & Context RAG", value: 91 },
+  { label: "PostgreSQL / MongoDB / Oracle DB", value: 90 },
+  { label: "WebSockets / Redis Pub/Sub / LiveKit WebRTC", value: 90 },
+  { label: "Python & FastAPI Microservices", value: 89 },
+  { label: "Docker / GitHub Actions / AWS", value: 86 },
 ];
+
+export type ProjectCategory =
+  | "Enterprise"
+  | "AI & Systems"
+  | "E-Commerce"
+  | "Agency / Tech"
+  | "Healthcare";
 
 export interface ProjectItem {
   id: string;
@@ -102,13 +115,88 @@ export interface ProjectItem {
   liveUrl?: string;
   displayUrl?: string;
   githubUrl?: string;
-  category: "E-Commerce" | "Agency / Tech" | "Healthcare" | "AI & Systems";
+  category: ProjectCategory;
   tags: string[];
   highlights: string[];
   isFeatured?: boolean;
 }
 
 export const projects: ProjectItem[] = [
+  {
+    id: "rajcotalk",
+    title: "RajcoTalk (RT)",
+    subtitle: "Dual-Topology Unified Communication System",
+    description:
+      "Enterprise unified communication platform engineered to run on both air-gapped offline LAN (zero-internet) and public WAN cloud topologies with compile-time build switching. Delivers full cross-platform parity with LiveKit SFU calling, Redis pub/sub messaging, and a FastAPI Generative UI microservice.",
+    liveUrl: "https://rajcotalk.tech",
+    displayUrl: "rajcotalk.tech",
+    category: "Enterprise",
+    tags: [
+      "React Native",
+      "Electron",
+      "Node.js",
+      "Redis",
+      "LiveKit WebRTC",
+      "FastAPI",
+    ],
+    highlights: [
+      "Air-Gapped LAN & Cloud WAN Build Switching",
+      "iOS, Android, Electron & Web PWA Parity",
+      "LiveKit SFU Calling & Native CallKeep Dialers",
+      "Generative UI Widgets for Live ERP Lookups",
+    ],
+    isFeatured: true,
+  },
+  {
+    id: "rajco-copilot",
+    title: "Rajco Copilot",
+    subtitle: "Autonomous Multi-Agent AI System",
+    description:
+      "Enterprise agentic copilot featuring multi-engine LLM switching, token-conservation guardrails, and automated failover for continuous operations. Integrates context-aware RAG pipelines with Oracle HR and inventory databases for natural language query resolution and automated PDF reporting.",
+    liveUrl: "https://copilot.rajcoapps.top",
+    displayUrl: "copilot.rajcoapps.top",
+    category: "AI & Systems",
+    tags: [
+      "Python",
+      "FastAPI",
+      "RAG Memory",
+      "Oracle DB",
+      "WebSockets",
+      "LLM Orchestration",
+    ],
+    highlights: [
+      "Multi-Engine LLM Switching & Failover",
+      "Token-Conservation Guardrails",
+      "Oracle HR & Inventory Context RAG",
+      "Automated Real-Time PDF Reporting",
+    ],
+    isFeatured: true,
+  },
+  {
+    id: "orchestrator-ai",
+    title: "Orchestrator AI",
+    subtitle: "Multi-LLM Gateway & Evaluation System",
+    description:
+      "High-throughput AI gateway using FastAPI and asyncio.gather to dispatch user prompts concurrently to 9 LLM providers (GPT-4o, Claude, Gemini, Grok, DeepSeek, etc.). Features a normalization pipeline for latency, token cost logging, and a 10th LLM 'Judge' model streaming real-time synthesized evaluations via SSE.",
+    githubUrl: "https://github.com/mohtashim42",
+    displayUrl: "github.com/mohtashim42",
+    category: "AI & Systems",
+    tags: [
+      "FastAPI",
+      "Python",
+      "asyncio.gather",
+      "SSE Streaming",
+      "Multi-LLM",
+      "React Dashboard",
+    ],
+    highlights: [
+      "9 LLM Concurrent Gateway",
+      "Latency & Cost Benchmarking",
+      "LLM Judge Synthesizer",
+      "Real-Time SSE Stream",
+    ],
+    isFeatured: true,
+  },
   {
     id: "cerova",
     title: "Cerova",
@@ -118,7 +206,16 @@ export const projects: ProjectItem[] = [
     liveUrl: "https://cerova.pk",
     displayUrl: "cerova.pk",
     category: "E-Commerce",
-    tags: ["Node.js", "Express", "React", "Next.js", "TypeScript", "MongoDB", "Tailwind CSS", "Docker"],
+    tags: [
+      "Node.js",
+      "Express",
+      "React",
+      "Next.js",
+      "TypeScript",
+      "MongoDB",
+      "Tailwind CSS",
+      "Docker",
+    ],
     highlights: [
       "Admin Dashboard & Storefront",
       "Inventory & Order Tracking",
@@ -136,7 +233,14 @@ export const projects: ProjectItem[] = [
     liveUrl: "https://maffsmobile.com",
     displayUrl: "maffsmobile.com",
     category: "E-Commerce",
-    tags: ["Next.js", "React", "Node.js", "TypeScript", "Tailwind CSS", "Payment Gateways"],
+    tags: [
+      "Next.js",
+      "React",
+      "Node.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Payment Gateways",
+    ],
     highlights: [
       "Mobile & Accessories Catalog",
       "Dynamic Cart & Fast Checkout",
@@ -154,7 +258,14 @@ export const projects: ProjectItem[] = [
     liveUrl: "https://flex-armour.com",
     displayUrl: "flex-armour.com",
     category: "E-Commerce",
-    tags: ["React", "Next.js", "Tailwind CSS", "TypeScript", "E-Commerce", "UI/UX Design"],
+    tags: [
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "TypeScript",
+      "E-Commerce",
+      "UI/UX Design",
+    ],
     highlights: [
       "Sportswear & Gear Catalog",
       "Modern Product Showcase",
@@ -172,7 +283,14 @@ export const projects: ProjectItem[] = [
     liveUrl: "https://www.syncops.tech",
     displayUrl: "syncops.tech",
     category: "Agency / Tech",
-    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Node.js", "REST APIs", "Cloud Deployments"],
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "REST APIs",
+      "Cloud Deployments",
+    ],
     highlights: [
       "Tech Agency Showcase",
       "Interactive Solutions Catalog",
@@ -190,7 +308,14 @@ export const projects: ProjectItem[] = [
     liveUrl: "https://lykaven.com",
     displayUrl: "lykaven.com",
     category: "Healthcare",
-    tags: ["Healthcare / B2B", "React", "Next.js", "TypeScript", "Catalog Architecture", "Inquiry Engine"],
+    tags: [
+      "Healthcare / B2B",
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Catalog Architecture",
+      "Inquiry Engine",
+    ],
     highlights: [
       "Surgical Instruments Index",
       "B2B Inquiry System",
@@ -199,52 +324,44 @@ export const projects: ProjectItem[] = [
     ],
     isFeatured: true,
   },
-  {
-    id: "orchestrator-ai",
-    title: "Orchestrator AI",
-    subtitle: "Multi-LLM Gateway & Evaluation System",
-    description:
-      "High-throughput AI gateway using FastAPI and asyncio.gather to dispatch user prompts concurrently to 9 LLM providers (GPT-4o, Claude, Gemini, Grok, DeepSeek, etc.). Features a normalization pipeline for latency, token cost logging, and a 10th LLM 'Judge' model streaming real-time synthesized evaluations via SSE.",
-    githubUrl: "https://github.com/mohtashim42",
-    displayUrl: "github.com/mohtashim42",
-    category: "AI & Systems",
-    tags: ["FastAPI", "Python", "asyncio.gather", "SSE Streaming", "Multi-LLM", "React Dashboard"],
-    highlights: [
-      "9 LLM Concurrent Gateway",
-      "Latency & Cost Benchmarking",
-      "LLM Judge Synthesizer",
-      "Real-Time SSE Stream",
-    ],
-    isFeatured: true,
-  },
 ];
 
 export const experience = [
   {
+    id: "9f4c2a1",
+    role: "Software Engineer",
+    org: "Rajco Industries",
+    location: "Sialkot, Pakistan",
+    period: "Jun 2025 — Present",
+    branch: "enterprise",
+    diff: [
+      "Architected and scaled enterprise web and cross-platform apps using React Native (Expo), Electron, Node.js, and TypeScript across production planning and order management workflows.",
+      "Engineered resilient backend systems, low-latency WebSockets (Socket.io), and Redis Pub/Sub, integrating PostgreSQL and Oracle DB connection pools for high-throughput enterprise data.",
+      "Implemented dual-topology network engines (air-gapped local LAN vs. cloud WAN), WebRTC video/voice pipelines via LiveKit SFU, and granular corporate ACL security.",
+      "Integrated autonomous Python FastAPI microservices with context-aware RAG, LLM orchestration, and voice-assisted navigation to automate operational reporting.",
+    ],
+  },
+  {
     id: "7b1e83d",
     role: "MERN Stack Developer",
-    org: "SyncOps",
+    org: "Syncops",
     location: "Gujranwala, Pakistan",
     period: "Jul 2023 — Sep 2025",
     branch: "main",
     diff: [
-      "Developed REST APIs and backend microservices using Node.js, Express, and FastAPI, keeping response times under 200ms on core endpoints.",
-      "Built real-time messaging and notification features using WebSockets (Socket.io) and Redis pub/sub.",
-      "Integrated LLM APIs (OpenAI, Gemini, Claude) into client web products to handle structured data extraction and automated workflows.",
-      "Containerized application environments using Docker and set up automated deployments on AWS (EC2/S3), Vercel, and Render.",
+      "Built and deployed full-stack web applications with Next.js, Node.js, and MongoDB, integrating Socket.io for low-latency live messaging and notifications.",
+      "Engineered token-based authentication middleware, secure Stripe payment processing, and automated deployment pipelines on AWS and Vercel.",
     ],
   },
   {
     id: "1c6a4f0",
-    role: "Software Engineer & Full Stack Developer",
-    org: "Upwork (Top-Rated Freelance)",
+    role: "Full-Stack Engineer",
+    org: "Freelance (Upwork)",
     location: "Remote",
     period: "Aug 2021 — Present",
     branch: "freelance",
     diff: [
-      "Delivered full-stack web applications, e-commerce stores, and custom client portals independently while maintaining a 5-star feedback rating.",
-      "Handled end-to-end development including UI implementation, backend setup, database structure, and live production deployment.",
-      "Built and launched over 15+ high-performance e-commerce and full-stack platforms across international client requirements.",
+      "Delivered 15+ full-stack web and mobile applications for global clients with a consistent 5.0 rating, covering architecture, database modeling, and deployment.",
     ],
   },
 ];
@@ -252,33 +369,39 @@ export const experience = [
 export const accomplishments = [
   {
     id: "01",
-    title: "15+ Production Platforms",
+    title: "2,600+ GitHub Contributions",
     detail:
-      "Built and launched 15+ full-stack and e-commerce platforms for client production environments.",
-    status: "shipped",
+      "Maintained active consistency in repository commits, system architecture refactors, and continuous feature delivery.",
+    status: "active",
   },
   {
     id: "02",
-    title: "5-Star Rating & 100% Satisfaction",
+    title: "Top Rated Freelance Record",
     detail:
-      "Maintained 100% Client Satisfaction & 5-Star Rating on Upwork delivering robust web, mobile, and AI solutions.",
-    status: "live",
+      "5-Star rated on Upwork with 15+ independently delivered full-stack production projects across SaaS and ERP domains.",
+    status: "5.0 ★",
   },
   {
     id: "03",
-    title: "Active Open-Source Contributor",
+    title: "Enterprise Real-Time & AI Systems",
     detail:
-      "Active GitHub contributor maintaining public projects covering web applications, automation scripts, and full-stack modules.",
-    status: "active",
+      "Shipped dual-topology unified comms (RajcoTalk) and autonomous multi-agent Oracle RAG copilots (Rajco Copilot) in production.",
+    status: "shipped",
   },
 ];
 
 export const education = [
   {
     school: "University of Sialkot",
-    degree: "Bachelor of Science in Computer Science",
+    degree: "Bachelor of Science in Computer Science (BSCS)",
     location: "Sialkot, Pakistan",
     period: "Sep 2021 — Nov 2025",
+  },
+  {
+    school: "Punjab Group of Colleges",
+    degree: "Intermediate in Computer Science (ICS)",
+    location: "Gujranwala, Pakistan",
+    period: "Jan 2019 — Jan 2021",
   },
 ];
 

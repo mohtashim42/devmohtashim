@@ -12,7 +12,7 @@ export default function Skills() {
         <SectionHeading
           path="~/stack.json"
           title="Technologies, frameworks & tools."
-          note="Production stack across full-stack engineering, multi-LLM architectures, and cloud services."
+          note="Production stack across cross-platform enterprise apps, real-time WebRTC/Redis systems, Oracle/PostgreSQL data, and multi-agent AI."
         />
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">

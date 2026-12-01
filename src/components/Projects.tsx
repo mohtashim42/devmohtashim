@@ -3,9 +3,16 @@
 import { useState } from "react";
 import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
-import { projects, ProjectItem } from "@/data/resume";
+import { projects } from "@/data/resume";
 
-const categories = ["All", "E-Commerce", "Agency / Tech", "Healthcare", "AI & Systems"] as const;
+const categories = [
+  "All",
+  "Enterprise",
+  "AI & Systems",
+  "E-Commerce",
+  "Agency / Tech",
+  "Healthcare",
+] as const;
 
 export default function Projects() {
   const [selectedCategory, setSelectedCategory] = useState<string>("All");
@@ -21,7 +28,7 @@ export default function Projects() {
         <SectionHeading
           path="~/projects --live"
           title="Shipped systems & production platforms."
-          note="Live e-commerce platforms, tech house solutions, and multi-model AI architectures."
+          note="Enterprise real-time communication, autonomous multi-agent AI copilots, and live commercial platforms."
         />
 
         {/* Filter categories */}

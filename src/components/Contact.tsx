@@ -20,7 +20,7 @@ export default function Contact() {
             Let&apos;s build something high-impact.
           </h2>
           <p className="text-[var(--text-muted)] max-w-lg mx-auto mb-10 leading-relaxed">
-            Open for full-stack engineering roles, multi-model AI integrations, high-scale e-commerce platforms, and freelance contracts.
+            Open for software engineering roles, real-time distributed architectures, multi-agent AI systems, and high-impact freelance builds.
           </p>
         </Reveal>
 
@@ -116,7 +116,7 @@ export default function Contact() {
       </div>
 
       <footer className="mt-24 pt-8 border-t border-[var(--surface-border)] max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[var(--text-muted)] mono-label">
-        <span>© {new Date().getFullYear()} {profile.name} — Full Stack & AI Engineer</span>
+        <span>© {new Date().getFullYear()} {profile.name} — Software Engineer</span>
         <div className="flex items-center gap-4">
           <a href={profile.github} target="_blank" rel="noopener noreferrer" className="hover:text-[var(--accent)]">
             GitHub

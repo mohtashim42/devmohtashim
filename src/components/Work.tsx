@@ -49,7 +49,7 @@ export default function Work() {
           </div>
         </Reveal>
 
-        <div className="grid md:grid-cols-1 gap-6 max-w-2xl">
+        <div className="grid md:grid-cols-2 gap-6">
           {education.map((ed, i) => (
             <Reveal key={ed.school} delay={i * 0.08}>
               <div className="rounded-xl border border-[var(--surface-border)] bg-[var(--surface)]/40 p-6 hover:border-[var(--copper)]/40 transition-colors">

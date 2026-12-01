@@ -10,27 +10,32 @@ import "@fontsource/jetbrains-mono/500.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Muhammad Mohtashim — Full Stack & AI Engineer",
+  title: "Muhammad Mohtashim — Software Engineer",
   description:
-    "Full Stack & AI Engineer with 3+ years of experience shipping 15+ production e-commerce platforms, SaaS microservices, and multi-LLM AI systems.",
+    "Software Engineer specializing in scalable enterprise web/mobile systems, dual-topology real-time architectures (LiveKit WebRTC, Redis), and multi-agent AI copilots.",
   keywords: [
     "Muhammad Mohtashim",
+    "Software Engineer",
     "Full Stack Engineer",
     "AI Engineer",
-    "Next.js Developer",
+    "RajcoTalk",
+    "Rajco Copilot",
+    "Next.js",
     "React Native",
+    "Electron",
     "FastAPI",
-    "MERN Stack",
-    "E-Commerce Developer",
-    "Multi-LLM",
+    "LiveKit WebRTC",
+    "Multi-Agent AI",
+    "Oracle DB",
     "Gujranwala",
+    "Sialkot",
     "Pakistan",
   ],
   authors: [{ name: "Muhammad Mohtashim" }],
   openGraph: {
-    title: "Muhammad Mohtashim — Full Stack & AI Engineer",
+    title: "Muhammad Mohtashim — Software Engineer",
     description:
-      "Full Stack & AI Engineer shipping production e-commerce platforms, enterprise microservices, and multi-model AI integrations.",
+      "Software Engineer building air-gapped & cloud enterprise systems, WebRTC pipelines, and autonomous multi-agent AI platforms.",
     type: "website",
   },
 };

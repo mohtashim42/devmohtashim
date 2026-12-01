@@ -3,13 +3,17 @@ import SectionHeading from "./SectionHeading";
 import { profile, languages } from "@/data/resume";
 
 const specs = [
-  { key: "role", value: profile.role },
+  { key: "role", value: `${profile.role} @ Rajco Industries` },
   { key: "location", value: profile.location },
-  { key: "focus", value: "Full-Stack · Multi-LLM Systems · E-Commerce" },
+  { key: "focus", value: "Enterprise · WebRTC · Multi-Agent AI" },
   { key: "languages", value: languages.join(", ") },
-  { key: "github", value: profile.githubUsername, href: profile.github },
+  {
+    key: "github",
+    value: `${profile.githubUsername} (${profile.githubContributions})`,
+    href: profile.github,
+  },
   { key: "linkedin", value: profile.linkedinUsername, href: profile.linkedin },
-  { key: "uptime", value: "3+ years (shipping since 2021)" },
+  { key: "uptime", value: "4+ years (shipping since 2021)" },
 ];
 
 export default function About() {
@@ -18,25 +22,33 @@ export default function About() {
       <div className="max-w-6xl mx-auto">
         <SectionHeading
           path="~/about.md"
-          title="A full stack & AI engineer who builds and ships end to end."
-          note="From database schema & high-throughput APIs to polished production storefronts."
+          title="A software engineer who architects and ships end to end."
+          note="From air-gapped LAN/WAN real-time platforms and Oracle RAG pipelines to production storefronts."
         />
         <div className="grid md:grid-cols-[1.2fr_1fr] gap-12 items-start">
           <Reveal delay={0.05}>
             <div className="space-y-5 text-[var(--text-muted)] text-base md:text-lg leading-relaxed">
               <p>
-                I build production-grade web applications, enterprise microservices, and multi-model AI integrations.
-                Over the past 3+ years, I have engineered and launched 15+ production e-commerce platforms, SaaS systems,
-                and real-time applications with a strong focus on clean code architecture, database optimization, and sub-200ms API performance.
+                I specialize in scalable enterprise web and cross-platform mobile/desktop systems,
+                high-throughput backend APIs, and real-time distributed architectures. Across 4+ years
+                of shipping production software and 2,600+ GitHub contributions, I have delivered 15+
+                production platforms spanning ERP, unified communications, and e-commerce.
               </p>
               <p>
-                My core expertise spans JavaScript/TypeScript (React, Next.js, Node.js, NestJS), Python (FastAPI, Flask), React Native (Expo),
-                and modern AI workflows including multi-LLM gateways (concurrent fan-out, SSE streaming, Judge models) and WhatsApp AI bots.
+                At <span className="text-[var(--accent)] font-medium">Rajco Industries</span>, I engineer
+                mission-critical enterprise systems using React Native (Expo), Electron, Node.js, TypeScript,
+                and Python FastAPI—powering dual-topology air-gapped LAN &amp; cloud WAN networks, LiveKit
+                WebRTC SFU video/voice pipelines, Redis Pub/Sub, and PostgreSQL/Oracle DB connection pools.
               </p>
               <p>
-                Whether architecting multi-tenant e-commerce platforms like <span className="text-[var(--accent)] font-medium">Cerova</span>,
-                high-volume storefronts like <span className="text-[var(--accent)] font-medium">Maffs Mobile</span> and <span className="text-[var(--accent)] font-medium">Flex Armour</span>,
-                or developing high-performance AI engines, I deliver scalable systems built for real-world traffic.
+                From building flagship internal platforms like{" "}
+                <span className="text-[var(--accent)] font-medium">RajcoTalk (RT)</span> and autonomous
+                multi-agent <span className="text-[var(--accent)] font-medium">Rajco Copilot</span> to
+                high-traffic commercial products like{" "}
+                <span className="text-[var(--accent)] font-medium">Cerova</span>,{" "}
+                <span className="text-[var(--accent)] font-medium">Maffs Mobile</span>, and{" "}
+                <span className="text-[var(--accent)] font-medium">Flex Armour</span>, I build resilient
+                software engineered for real-world scale.
               </p>
             </div>
           </Reveal>
